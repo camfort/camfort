@@ -377,7 +377,7 @@ library
     , parallel ==3.2.*
     , pipes ==4.3.*
     , pretty >=1.1 && <2
-    , sbv >=8.0 && <13
+    , sbv >=8.0 && <11
     , singletons >=3.0
     , singletons-base >=3.0
     , singletons-th >=3.0
@@ -412,7 +412,7 @@ executable camfort
     , lens >=4.15.1 && <6
     , mtl >=2.1 && <2.4
     , optparse-applicative >=0.14 && <0.19
-    , sbv >=8.0 && <13
+    , sbv >=8.0 && <11
     , text >=0.11.2.3 && <2.2
     , uniplate >=1.6.10 && <1.7
     , verifiable-expressions >=0.6.3 && <0.8.0
@@ -471,7 +471,7 @@ test-suite spec
     , lens >=4.15.1 && <6
     , mtl >=2.1 && <2.4
     , regex-compat >=0.95 && <1
-    , sbv >=8.0 && <13
+    , sbv >=8.0 && <11
     , silently ==1.2.*
     , strict >=0.3.2 && <1
     , temporary >=1.2.0.4 && <1.4
